@@ -1,61 +1,448 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vishal Singoju | AI/ML Engineer</title>
-<meta name="description" content="Vishal Singoju builds AI products for finance: retrieval, computer vision and apps.">
-<style>
-:root{--bg:#f7f9fa;--card:#fff;--text:#14222a;--muted:#55676f;--line:#dce4e7;--accent:#0f766e}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1b21;--card:#16262e;--text:#e8f0f2;--muted:#9db1b9;--line:#263b45;--accent:#2dd4bf}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:760px;margin:0 auto;padding:56px 20px}
-h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15;margin:0}
-h2{font-size:1.25rem;margin:48px 0 16px}
-a{color:var(--accent)}
-.role{color:var(--accent);font-weight:600;margin:8px 0 16px}
-nav{display:flex;flex-wrap:wrap;gap:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
-article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
-article h3{margin:0 0 6px;font-size:1.05rem}
-article p{margin:0 0 10px}
-small,footer{color:var(--muted)}
-footer{margin-top:56px;font-size:.9rem}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vishal Singoju — AI &amp; Software Engineering</title>
+  <meta name="description" content="Personal portfolio of Vishal Singoju — developer focused on artificial intelligence, software engineering, LLMs, RAG, and financial technology.">
+  <meta name="author" content="Vishal Singoju">
+  <meta name="keywords" content="Vishal Singoju, AI Engineering, Software Engineering, LLMs, RAG, Financial Technology, FinRAG, Portfolio">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="canonical" href="https://singoju.is-a.dev/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vishal Singoju — AI &amp; Software Engineering">
+  <meta property="og:description" content="Building with code. Exploring with curiosity. Developer focused on AI engineering, LLMs, RAG, and financial technology.">
+  <meta property="og:url" content="https://singoju.is-a.dev/">
+  <meta property="og:site_name" content="Vishal Singoju">
+  <meta property="og:image" content="https://singoju.is-a.dev/assets/images/og-card.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vishal Singoju — AI &amp; Software Engineering">
+  <meta name="twitter:description" content="Building with code. Exploring with curiosity. Developer focused on AI engineering, RAG, and financial technology.">
+  <meta name="twitter:image" content="https://singoju.is-a.dev/assets/images/og-card.png">
+
+  <!-- Favicons (relative paths for GitHub Pages and custom domain) -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
+
+  <!-- Typography (2-family pairing: Inter + JetBrains Mono, with system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (relative paths) -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <link rel="stylesheet" href="./css/animations.css">
+
+  <script>
+    document.documentElement.classList.add("js-enhanced");
+  </script>
 </head>
 <body>
-<main>
-<header>
-<h1>Vishal Singoju</h1>
-<p class="role">AI/ML Engineer · FinTech</p>
-<p>I build AI products for finance, with a focus on retrieval quality, answers you can verify, and software that is live rather than stuck in a notebook.</p>
-<nav>
-<a href="https://github.com/VishalSingoju">GitHub</a>
-<a href="https://www.linkedin.com/in/vishalsingoju">LinkedIn</a>
-<a href="https://x.com/VSingoju">X</a>
-<a href="mailto:vsingoju17@gmail.com">Email</a>
-</nav>
-</header>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<h2>Projects</h2>
-<div class="grid">
-<article><h3><a href="https://github.com/VishalSingoju/FinRAG">FinRAG</a></h3><p>Upload a 300-page annual report and get an answer that cites the exact PDF pages.</p><small>RAG · Streamlit · Docker</small></article>
-<article><h3><a href="https://github.com/VishalSingoju/Pneumonia-Detection">Pneumonia Detection</a></h3><p>A convolutional neural network that screens chest X-rays for pneumonia, with a web interface.</p><small>TensorFlow · Keras · Streamlit</small></article>
-<article><h3><a href="https://github.com/VishalSingoju/ReelVault">ReelVault</a></h3><p>A share-sheet web app that summarizes, tags and groups the reels you save.</p><small>PWA · Claude API</small></article>
-<article><h3><a href="https://github.com/VishalSingoju/Broke_Or_Not">Broke Or Not</a></h3><p>An offline expense tracker with multiple accounts, debt tracking and INR support.</p><small>Flutter · Hive</small></article>
-<article><h3><a href="https://github.com/VishalSingoju/ASD-STE100-skill">ASD-STE100 Skill</a></h3><p>A Claude skill for clearer technical writing, with a rules reference and checker script.</p><small>Python · Claude</small></article>
-</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Vishal Singoju home">
+        <span class="brand-mark" aria-hidden="true">VS</span>
+        <span>Vishal Singoju</span>
+      </a>
 
-<h2>Skills</h2>
-<p><strong>Languages:</strong> Python, Dart, JavaScript, HTML, CSS<br>
-<strong>AI/ML:</strong> TensorFlow, Keras, OpenCV, Sentence Transformers, ChromaDB, Gemini, Claude API<br>
-<strong>Apps and deployment:</strong> Streamlit, Flutter, Docker, Vercel, Git</p>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-<h2>Currently</h2>
-<p>Improving RAG quality with hybrid search, reranking and evaluation, and extending FinRAG to compare multiple reports.</p>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Open navigation menu"
+      >
+        <svg class="icon" id="nav-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="7" y2="7"></line>
+          <line x1="4" x2="20" y1="12" y2="12"></line>
+          <line x1="4" x2="20" y1="17" y2="17"></line>
+        </svg>
+        <svg class="icon" id="nav-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" hidden>
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
 
-<footer>© 2026 Vishal Singoju</footer>
-</main>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container">
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Background</a></li>
+            <li><a href="#exploring">Currently Exploring</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero-eyebrow">
+          <span class="hero-eyebrow-rule" aria-hidden="true"></span>
+          <span>Vishal Singoju · AI, Software &amp; FinTech</span>
+        </p>
+
+        <h1 class="hero-title" id="hero-title">Building with code. Exploring with curiosity.</h1>
+
+        <p class="hero-description">
+          I'm a developer interested in artificial intelligence, software engineering, and the intersection of technology and finance. I enjoy turning ideas into practical projects and continuously learning through building.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            <span>View Projects</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14"></path>
+              <path d="m19 12-7 7-7-7"></path>
+            </svg>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/VishalSingoju" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+
+        <dl class="hero-colophon">
+          <div class="colophon-cell">
+            <dt class="colophon-label">Domain Focus</dt>
+            <dd class="colophon-value">AI Engineering, LLMs &amp; RAG</dd>
+          </div>
+          <div class="colophon-cell">
+            <dt class="colophon-label">Education</dt>
+            <dd class="colophon-value tabular">B.Tech Graduate · 7.60 CGPA</dd>
+          </div>
+          <div class="colophon-cell">
+            <dt class="colophon-label">Core Languages</dt>
+            <dd class="colophon-value">Python, JavaScript, TypeScript, SQL</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index tabular">01 · About</span>
+          <div>
+            <h2 class="section-title" id="about-heading">Practical software built around verifiable outputs.</h2>
+          </div>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-prose">
+            <p>
+              I am a <strong>B.Tech graduate (7.60 CGPA)</strong> interested in software engineering, applied machine learning, and financial technology. My work focuses on turning ideas into usable software—from retrieval-augmented generation workflows for company annual reports to structured reasoning tools and local-first finance apps.
+            </p>
+            <p>
+              I build primarily with <strong>Python, JavaScript, TypeScript, and SQL</strong>, alongside PostgreSQL, Git, and Vercel. I care about clean system boundaries, grounded answers you can verify against primary sources, and shipping working products rather than leaving code inside notebooks.
+            </p>
+          </div>
+
+          <aside class="profile-spec" aria-label="Developer summary">
+            <div class="profile-spec-header">
+              <span class="spec-title">Profile</span>
+              <span class="spec-badge">Open to AI &amp; Software</span>
+            </div>
+            <dl class="spec-rows">
+              <div class="spec-row">
+                <dt>Name</dt>
+                <dd>Vishal Singoju</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Degree</dt>
+                <dd class="tabular">B.Tech · 7.60 CGPA</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Languages</dt>
+                <dd>Python, JS, TS, SQL</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Infrastructure</dt>
+                <dd>PostgreSQL, Git, Vercel</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Focus</dt>
+                <dd>LLMs, RAG, AI in Finance</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index tabular">02 · Skills</span>
+          <div>
+            <h2 class="section-title" id="skills-heading">Languages, tools, and technical focus.</h2>
+            <p class="section-lead">Core stack used across software engineering, data persistence, and applied AI builds.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Programming</h3>
+            <ul class="skill-list">
+              <li><span>JavaScript</span><span class="skill-tag">ES6+</span></li>
+              <li><span>TypeScript</span><span class="skill-tag">Typed JS</span></li>
+              <li><span>Python</span><span class="skill-tag">AI &amp; Backend</span></li>
+              <li><span>SQL</span><span class="skill-tag">Queries &amp; Schema</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Tools</h3>
+            <ul class="skill-list">
+              <li><span>PostgreSQL</span><span class="skill-tag">Relational DB</span></li>
+              <li><span>Git</span><span class="skill-tag">Version Control</span></li>
+              <li><span>Vercel</span><span class="skill-tag">Deployment</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-group skill-group-accent">
+            <h3 class="skill-group-title">Interests</h3>
+            <ul class="skill-list">
+              <li><span>Artificial Intelligence</span><span class="skill-tag">Systems</span></li>
+              <li><span>Machine Learning</span><span class="skill-tag">Modeling</span></li>
+              <li><span>LLMs</span><span class="skill-tag">Applications</span></li>
+              <li><span>Retrieval-Augmented Generation</span><span class="skill-tag">Grounded QA</span></li>
+              <li><span>Financial Technology</span><span class="skill-tag">FinTech</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index tabular">03 · Selected Work</span>
+          <div>
+            <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+            <p class="section-lead">Public repositories spanning financial document retrieval, structured engineering workflows, offline finance, and computer vision.</p>
+          </div>
+        </div>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-group" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Vision</button>
+            <button type="button" class="filter-btn" data-filter="finance" aria-pressed="false">Finance</button>
+            <button type="button" class="filter-btn" data-filter="tooling" aria-pressed="false">Tooling</button>
+          </div>
+          <p class="github-sync-status" id="github-sync-status" aria-live="polite">
+            <span class="status-dot" id="github-status-dot" aria-hidden="true"></span>
+            <span id="github-status-text">Syncing repository metadata…</span>
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <noscript>
+            <p>Enable JavaScript to use interactive project filters, or inspect all repositories directly on <a href="https://github.com/VishalSingoju">GitHub</a>.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Background -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index tabular">04 · Background</span>
+          <div>
+            <h2 class="section-title" id="experience-heading">Education and independent engineering.</h2>
+            <p class="section-lead">Academic training paired with self-directed software and AI/ML project work.</p>
+          </div>
+        </div>
+
+        <div class="timeline-list reveal">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-kind">Education</span>
+              <span class="timeline-period tabular">B.Tech · 7.60 CGPA</span>
+            </div>
+            <div>
+              <h3 class="timeline-title">Bachelor of Technology (B.Tech)</h3>
+              <p class="timeline-subtitle">Undergraduate Engineering Degree</p>
+              <p class="timeline-body">
+                Graduated with a 7.60 CGPA, establishing foundations in programming, relational databases, algorithms, and applied machine learning.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-kind">Personal Projects</span>
+              <span class="timeline-period">Independent Development</span>
+            </div>
+            <div>
+              <h3 class="timeline-title">Software Engineering &amp; Applied AI Builds</h3>
+              <p class="timeline-subtitle">Self-Directed Open-Source Repositories</p>
+              <p class="timeline-body">
+                Built end-to-end personal projects across retrieval-augmented financial analysis (FinRAG), structured engineering frameworks (First Principles Skill), offline multi-account personal finance tracking (Broke Or Not), and real-time gesture-to-speech software (SignSpeak).
+              </p>
+              <ul class="timeline-points">
+                <li>Implemented document-grounded QA pipelines combining PDF parsing, dense embeddings, vector search, and LLM generation.</li>
+                <li>Focused on local-first storage, deterministic data models, and containerized deployment workflows.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently Exploring -->
+    <section class="section" id="exploring" aria-labelledby="exploring-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index tabular">05 · Currently Exploring</span>
+          <div>
+            <h2 class="section-title" id="exploring-heading">Active areas of study and engineering.</h2>
+          </div>
+        </div>
+
+        <div class="exploring-list reveal">
+          <article class="exploring-item">
+            <span class="exploring-num tabular">01</span>
+            <h3 class="exploring-title">AI Engineering</h3>
+            <p class="exploring-desc">Building reliable evaluation loops, structured outputs, and observable AI application pipelines.</p>
+          </article>
+          <article class="exploring-item">
+            <span class="exploring-num tabular">02</span>
+            <h3 class="exploring-title">LLM Applications</h3>
+            <p class="exploring-desc">Turning foundation models into focused tools with clear constraints and verifiable outputs.</p>
+          </article>
+          <article class="exploring-item">
+            <span class="exploring-num tabular">03</span>
+            <h3 class="exploring-title">Retrieval-Augmented Generation</h3>
+            <p class="exploring-desc">Improving document chunking, hybrid search, reranking, and page-level citation accuracy.</p>
+          </article>
+          <article class="exploring-item">
+            <span class="exploring-num tabular">04</span>
+            <h3 class="exploring-title">AI in Finance</h3>
+            <p class="exploring-desc">Extracting auditable answers from annual reports, filings, and financial statements.</p>
+          </article>
+          <article class="exploring-item">
+            <span class="exploring-num tabular">05</span>
+            <h3 class="exploring-title">Software Development</h3>
+            <p class="exploring-desc">Designing clean SQL schemas, resilient frontends, and maintainable full-stack architectures.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index tabular">06 · Contact</span>
+          <div>
+            <h2 class="section-title" id="contact-heading">Connect</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid reveal">
+          <p class="contact-copy">
+            Open to software engineering and AI/ML opportunities, especially around retrieval systems, financial technology, and practical product engineering.
+          </p>
+
+          <div class="contact-links">
+            <a class="contact-row" href="https://github.com/VishalSingoju" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row-key">GitHub</span>
+              <span class="contact-row-label">
+                <span>github.com/VishalSingoju</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </span>
+            </a>
+
+            <a class="contact-row" href="mailto:vishal
+            singoju@gmail.com">
+              <span class="contact-row-key">Email</span>
+              <span class="contact-row-label">
+                <span>vsingoju17@gmail.com</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </span>
+            </a>
+
+            <a class="contact-row" href="https://www.linkedin.com/in/vishalsingoju" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row-key">LinkedIn</span>
+              <span class="contact-row-label">
+                <span>linkedin.com/in/vishalsingoju</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </span>
+            </a>
+
+            <a class="contact-row" href="https://x.com/VSingoju" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row-key">X</span>
+              <span class="contact-row-label">
+                <span>x.com/VSingoju</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="tabular">&copy; <span id="current-year">2026</span> Vishal Singoju.</p>
+      <div class="footer-links">
+        <a href="https://github.com/VishalSingoju" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://vishalsingoju.github.io/singoju/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/projects.js" defer></script>
+  <script src="./js/github.js" defer></script>
+  <script src="./js/main.js" defer></script>
 </body>
 </html>

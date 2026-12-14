@@ -1,0 +1,48 @@
+/*
+ * Subtle reveal animations (< 200ms transitions elsewhere, full reduced-motion support)
+ */
+
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-enhanced .reveal {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 220ms var(--ease-out),
+    transform 220ms var(--ease-out);
+}
+
+.js-enhanced .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js-enhanced .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .btn,
+  .nav-toggle,
+  .filter-btn,
+  .project-toggle,
+  .project-card,
+  .contact-row {
+    transition: none;
+  }
+
+  .btn:active,
+  .nav-toggle:active,
+  .filter-btn:active,
+  .project-toggle:active {
+    transform: none;
+  }
+}
