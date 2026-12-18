@@ -25,6 +25,10 @@
   .exploring-desc {
     grid-column: 2;
   }
+
+  .book-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
@@ -73,5 +77,13 @@
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-1);
+  }
+
+  .book-card {
+    padding: var(--space-5);
+  }
+
+  .book-specs {
+    grid-template-columns: 1fr;
   }
 }

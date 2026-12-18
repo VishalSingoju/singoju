@@ -34,6 +34,34 @@
     return svg;
   }
 
+  function createDownloadIcon() {
+    var svgNS = "http://www.w3.org/2000/svg";
+    var svg = doc.createElementNS(svgNS, "svg");
+    svg.setAttribute("class", "icon");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "1.75");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+
+    var p1 = doc.createElementNS(svgNS, "path");
+    p1.setAttribute("d", "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4");
+    var p2 = doc.createElementNS(svgNS, "polyline");
+    p2.setAttribute("points", "7 10 12 15 17 10");
+    var p3 = doc.createElementNS(svgNS, "line");
+    p3.setAttribute("x1", "12");
+    p3.setAttribute("x2", "12");
+    p3.setAttribute("y1", "15");
+    p3.setAttribute("y2", "3");
+
+    svg.appendChild(p1);
+    svg.appendChild(p2);
+    svg.appendChild(p3);
+    return svg;
+  }
+
   function renderProjectCard(project) {
     var card = createEl("article", "project-card");
     card.dataset.domains = project.domains.join(",");
@@ -291,8 +319,106 @@
     }
   }
 
+  function renderBookCard(book) {
+    var card = createEl("article", "book-card");
+
+    var metaRow = createEl("div", "project-card-top");
+    metaRow.appendChild(createEl("span", "project-category", book.category));
+    metaRow.appendChild(
+      createEl(
+        "span",
+        "project-meta-live tabular",
+        [book.format, book.pages, book.fileSize, book.edition].join(" · ")
+      )
+    );
+
+    var title = createEl("h3", "project-title", book.title);
+    var subtitle = createEl("p", "book-subtitle", book.subtitle);
+    var summary = createEl("p", "project-summary", book.summary);
+
+    var specsGrid = createEl("dl", "book-specs");
+    book.specs.forEach(function (spec) {
+      var item = createEl("div", "book-spec-item");
+      item.appendChild(createEl("dt", "", spec.label));
+      item.appendChild(createEl("dd", "tabular", spec.value));
+      specsGrid.appendChild(item);
+    });
+
+    var topicList = createEl("ul", "project-tech");
+    topicList.setAttribute("aria-label", "Topics covered");
+    book.topics.forEach(function (topic) {
+      topicList.appendChild(createEl("li", "", topic));
+    });
+
+    var tocId = "toc-" + book.id;
+    var details = createEl("div", "project-details");
+    details.id = tocId;
+    details.hidden = true;
+
+    var tocList = createEl("ul", "book-toc-list");
+    book.parts.forEach(function (part) {
+      tocList.appendChild(createEl("li", "", part));
+    });
+    details.appendChild(tocList);
+
+    var actions = createEl("div", "project-actions");
+    var links = createEl("div", "project-links");
+
+    var downloadBtn = createEl("a", "btn btn-primary");
+    downloadBtn.href = book.fileUrl;
+    downloadBtn.setAttribute("download", book.downloadName);
+    downloadBtn.appendChild(createDownloadIcon());
+    downloadBtn.appendChild(createEl("span", "", "Download Free PDF (" + book.fileSize + ")"));
+    links.appendChild(downloadBtn);
+
+    var readLink = createEl("a", "project-link");
+    readLink.href = book.fileUrl;
+    readLink.target = "_blank";
+    readLink.rel = "noopener noreferrer";
+    readLink.appendChild(createEl("span", "", "Open in Browser"));
+    readLink.appendChild(createExternalArrowIcon());
+    links.appendChild(readLink);
+
+    var toggleBtn = createEl("button", "project-toggle", "Table of contents");
+    toggleBtn.type = "button";
+    toggleBtn.setAttribute("aria-expanded", "false");
+    toggleBtn.setAttribute("aria-controls", tocId);
+    toggleBtn.addEventListener("click", function () {
+      var expanded = toggleBtn.getAttribute("aria-expanded") === "true";
+      toggleBtn.setAttribute("aria-expanded", String(!expanded));
+      toggleBtn.textContent = expanded ? "Table of contents" : "Hide contents";
+      details.hidden = expanded;
+    });
+
+    actions.appendChild(links);
+    actions.appendChild(toggleBtn);
+
+    card.appendChild(metaRow);
+    card.appendChild(title);
+    card.appendChild(subtitle);
+    card.appendChild(summary);
+    card.appendChild(specsGrid);
+    card.appendChild(topicList);
+    card.appendChild(details);
+    card.appendChild(actions);
+
+    return card;
+  }
+
+  function initBooks() {
+    var grid = doc.getElementById("books-grid");
+    var books = global.PortfolioBooks ? global.PortfolioBooks.list : [];
+    if (!grid || !books.length) return;
+
+    grid.innerHTML = "";
+    books.forEach(function (book) {
+      grid.appendChild(renderBookCard(book));
+    });
+  }
+
   doc.addEventListener("DOMContentLoaded", function () {
     initProjects();
+    initBooks();
     initMobileNav();
     initActiveSectionNav();
     initRevealAnimations();

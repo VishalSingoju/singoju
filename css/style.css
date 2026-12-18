@@ -1012,3 +1012,99 @@ a:hover {
 .footer-links a:hover {
   color: var(--accent-primary);
 }
+
+/* Books Page & Main Teaser */
+.books-teaser {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 2px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+}
+
+.books-teaser-meta {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-primary);
+}
+
+.books-teaser-title {
+  margin: 0 0 var(--space-2);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.books-teaser-copy {
+  margin: 0;
+  max-width: var(--measure);
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.books-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.book-card {
+  padding: var(--space-6);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+}
+
+.book-subtitle {
+  margin: 0 0 var(--space-3);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.book-specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0 0 var(--space-5);
+  padding: var(--space-4);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.book-spec-item dt {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-1);
+}
+
+.book-spec-item dd {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.book-toc-list {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.book-toc-list li {
+  margin-bottom: var(--space-2);
+}
+
+.book-toc-list li:last-child {
+  margin-bottom: 0;
+}
+

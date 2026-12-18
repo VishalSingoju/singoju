@@ -10,8 +10,11 @@ Personal developer portfolio for Vishal Singoju built exclusively with **HTML5**
 ```text
 singoju/
 ├── index.html
+├── books.html
 ├── README.md
 ├── assets/
+│   ├── books/
+│   │   └── The_Software_Engineers_Field_Manual.pdf
 │   ├── images/
 │   │   └── og-card.png
 │   ├── icons/
@@ -22,6 +25,7 @@ singoju/
 │   └── animations.css
 └── js/
     ├── main.js
+    ├── books.js
     ├── projects.js
     └── github.js
 ```
